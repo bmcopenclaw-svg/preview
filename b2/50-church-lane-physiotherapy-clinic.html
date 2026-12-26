@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHURCH LANE PHYSIOTHERAPY CLINIC LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for CHURCH LANE PHYSIOTHERAPY CLINIC LTD. Not the live website.">
+<style>:root{--brand:#1c4e80;--brand-deep:#10263c;--brand-deep2:#163650;--accent:#8fd0ff;--accent-ink:#1c4e80;--soft:#eef3f8;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for CHURCH LANE PHYSIOTHERAPY CLINIC LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Newcastle-under-Lyme</span>
+  <span><a href="tel:01782719232">01782 719 232</a></span>
+  
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="CHURCH LANE PHYSIOTHERAPY CLINIC LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">CHURCH LANE PHYSIOTHERAPY CLINIC LTD</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Physiotherapy · Newcastle-under-Lyme</p>
+      <h1>Over 30 Years of Experience</h1>
+      <p class="lead">Call Church Lane Physiotherapy Clinic Ltd in Newcastle-Under-Lyme: 01782 719 232</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01782719232">01782 719 232</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01782719232">01782 719 232</a><p class="sub2">01782 719 232</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Over 30 Years of Experience.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>30+ years’ experience working in private practice and clinical settings.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>All our physiotherapists are HPC registered and our sports injury clinic is recognised by all major health insurance companies.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>We also have a team of specialists in women’s health treating all forms of incontinence and fitting of pessaries.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>30+ years&#x27; experience</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Company No. 04193467</b><span>Incorporated 2001 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Based in Newcastle-under-Lyme</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Call us</b><span>01782 719 232</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Physiotherapy services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Women’s Health and Incontinence</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Back pain</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Neck pain</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Treatments</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Booking</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Church Lane Physiotherapy Clinic</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Over 30 Years of Experience.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>All our physiotherapists are HPC registered and our sports injury clinic is recognised by all major health insurance companies.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>We also have a team of specialists in women’s health treating all forms of incontinence and fitting of pessaries.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Newcastle-under-Lyme.</p></div>
+    <ul class="areas"><li class="lead">Newcastle-under-Lyme</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01782719232"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01782 719 232</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Brock Way, Newcastle-under-Lyme, Staffordshire, ST5 6AZ.</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>CHURCH LANE PHYSIOTHERAPY CLINIC LTD</b> · Company No. 04193467 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Church Lane Physiotherapy Clinic, 2 Brock Way, Knutton, Newcastle-Under-Lyme, Staffordshire, ST5 6AZ</div>
+  <div>Preview mock-up only — the live website at churchlanephysiotherapy.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Church Lane Physiotherapy Clinic</div>
+</div></footer>
+</body>
+</html>

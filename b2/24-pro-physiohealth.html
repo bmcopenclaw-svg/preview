@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRO-PHYSIOHEALTH LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for PRO-PHYSIOHEALTH LTD. Not the live website.">
+<style>:root{--brand:#0b5d6b;--brand-deep:#082a31;--brand-deep2:#0e3d47;--accent:#ffd166;--accent-ink:#0b5d6b;--soft:#eaf4f6;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for PRO-PHYSIOHEALTH LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Guildford</span>
+  <span><a href="tel:01483220207">01483 220 207</a></span>
+  <span><a href="mailto:info@prophysiohealth.co.uk">info@prophysiohealth.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="PRO-PHYSIOHEALTH LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">PRO-PHYSIOHEALTH LTD</span></a>
+  <nav class="links"><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Physiotherapy · Guildford</p>
+      <h1>Your Recovery Our Priority</h1>
+      <p class="lead">Trusted by patients, GPs, and orthopaedic consultants alike, our physiotherapy clinic is committed to providing the highest standards of treatment with a clear focus on improving our patients’ health, mobility, and overall physical wellbeing.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01483220207">01483 220 207</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01483220207">01483 220 207</a><p class="sub2">01483 220 207</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>All our physiotherapist are registered acupuncturists​​.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Company No. 09949215</b><span>Incorporated 2016 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Based in Guildford</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Call us</b><span>01483 220 207</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Email us</b><span>info@prophysiohealth.co.uk</span></div></div></div></div>
+
+
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Pro-Physiohealth</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>All our physiotherapist are registered acupuncturists​​.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Guildford.</p></div>
+    <ul class="areas"><li class="lead">Guildford</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01483220207"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01483 220 207</span></div></a><a class="row" href="mailto:info@prophysiohealth.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>info@prophysiohealth.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Surrey KT14 6DH</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>PRO-PHYSIOHEALTH LTD</b> · Company No. 09949215 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): C/O Centora James Limited Jury Farm, Ripley Lane, West Horsley, Surrey, England, KT24 6JT</div>
+  <div>Preview mock-up only — the live website at prophysiohealth.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Pro-Physio Health</div>
+</div></footer>
+</body>
+</html>

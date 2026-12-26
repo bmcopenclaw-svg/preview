@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J THORNTON PAVING &amp; LANDSCAPING LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for J THORNTON PAVING &amp; LANDSCAPING LTD. Not the live website.">
+<style>:root{--brand:#1d4ed8;--brand-deep:#0f1d3a;--brand-deep2:#152a4f;--accent:#93c5fd;--accent-ink:#1d4ed8;--soft:#eff4fa;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for J THORNTON PAVING &amp; LANDSCAPING LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Norwich</span>
+  <span><a href="tel:01508813956">01508 813 956</a></span>
+  <span><a href="mailto:info@jthorntonpavingandlandscaping.co.uk">info@jthorntonpavingandlandscaping.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="J THORNTON PAVING &amp; LANDSCAPING LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">J THORNTON PAVING &amp; LANDSCAPING LTD</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get a free quote</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Landscaping · Norwich</p>
+      <h1>Experienced landscape gardener in Norwich</h1>
+      <p class="lead">If you are looking for an experienced landscape gardener, you can rely on J Thornton Paving &amp; Landscaping Ltd. We are based in Norwich. Call us now.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get a free quote</a>
+        <a class="btn ghost" href="tel:01508813956">01508 813 956</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01508813956">01508 813 956</a><p class="sub2">01508 813 956</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Over 16 years of experience.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>With over 16 years of experience in the landscaping industry, we can undertake projects of all sizes and complexities.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Friendly and reliable team.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Get in touch with us for a free quote.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Fully insured</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c0-9 6-16 16-16 0 10-6 15-13 16 M4 20c3-5 7-8 12-10"/></svg></div><div><b>Free quotes</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Family-run</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>16+ years&#x27; experience</b><span>As stated on your website</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Landscaping services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>LANDSCAPING</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>PAVING</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>FENCING</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>DRIVEWAYS</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose J Thornton Paving &amp; Landscaping</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Over 16 years of experience.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Friendly and reliable team.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>We are a family-run company offering a range of landscaping services to homeowners.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Norwich.</p></div>
+    <ul class="areas"><li class="lead">Norwich</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01508813956"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01508 813 956</span></div></a><a class="row" href="mailto:info@jthorntonpavingandlandscaping.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>info@jthorntonpavingandlandscaping.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>West View, Poringland, Norwich, NR14 7LW</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>J THORNTON PAVING &amp; LANDSCAPING LTD</b> · Company No. 12014076 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): 20 Bligh Close Framingham Earl, Norwich, Norfolk, England, NR14 7SF</div>
+  <div>Preview mock-up only — the live website at jthorntonpavingandlandscaping.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; J Thornton Paving &amp; Landscaping</div>
+</div></footer>
+</body>
+</html>

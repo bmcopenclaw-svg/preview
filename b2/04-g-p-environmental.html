@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G.P. ENVIRONMENTAL LIMITED — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for G.P. ENVIRONMENTAL LIMITED. Not the live website.">
+<style>:root{--brand:#14532d;--brand-deep:#0c2917;--brand-deep2:#123c21;--accent:#e7c873;--accent-ink:#14532d;--soft:#f1f4ec;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for G.P. ENVIRONMENTAL LIMITED — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Glasgow</span>
+  <span><a href="tel:01413386530">0141 338 6530</a></span>
+  <span><a href="mailto:info@gpenv.co.uk">info@gpenv.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="G.P. ENVIRONMENTAL LIMITED logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">G.P. ENVIRONMENTAL LIMITED</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Pest Control · Glasgow</p>
+      <h1>GP Environmental Ltd</h1>
+      <p class="lead">GP Environmental LTD, Glasgow, offer environmental services to homeowners &amp; businesses including pest control &amp; hygiene services call now on 0845 310 5506</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01413386530">0141 338 6530</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01413386530">0141 338 6530</a><p class="sub2">0141 338 6530</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>All of the work we undertake in these areas is carried out by experienced, certified technicians.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>, or for emergencies please use our 24 hour Freephone number.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>GP Environmental is an established company based in Glasgow that provides a number of key environmental services to clients throughout the UK.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>24/7 service</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Company No. SC188209</b><span>Incorporated 1998 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Based in Glasgow</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Call us</b><span>0141 338 6530</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Pest Control services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Pest Control Commercial Pest Control</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Domestic Pest Control</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Hygiene Services</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Industrial Cleaning</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Landscaping</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose G.P. Environmental</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>All of the work we undertake in these areas is carried out by experienced, certified technicians.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Glasgow.</p></div>
+    <ul class="areas"><li class="lead">Glasgow</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01413386530"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>0141 338 6530</span></div></a><a class="row" href="mailto:info@gpenv.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>info@gpenv.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Registered office (Companies House)</b><span>29 Brandon Street, Hamilton, South Lanarkshire, ML3 6DA</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>G.P. ENVIRONMENTAL LIMITED</b> · Company No. SC188209 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): 29 Brandon Street, Hamilton, South Lanarkshire, ML3 6DA</div>
+  <div>Preview mock-up only — the live website at gp-environmental.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; GP Environmental</div>
+</div></footer>
+</body>
+</html>

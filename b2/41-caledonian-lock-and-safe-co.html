@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CALEDONIAN LOCK &amp; SAFE CO LTD. — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for CALEDONIAN LOCK &amp; SAFE CO LTD.. Not the live website.">
+<style>:root{--brand:#1d4ed8;--brand-deep:#0f1d3a;--brand-deep2:#152a4f;--accent:#93c5fd;--accent-ink:#1d4ed8;--soft:#eff4fa;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for CALEDONIAN LOCK &amp; SAFE CO LTD. — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Glasgow</span>
+  <span><a href="tel:01312240035">0131 224 0035</a></span>
+  <span><a href="mailto:enquiries@caledonianlock-safe.co.uk">enquiries@caledonianlock-safe.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="CALEDONIAN LOCK &amp; SAFE CO LTD. logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">CALEDONIAN LOCK &amp; SAFE CO LTD.</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get a free quote</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Locksmiths · Glasgow</p>
+      <h1>TRUSTED LOCAL LOCKSMITH SERVICES IN GLASGOW</h1>
+      <p class="lead">Looking for locksmith services in Glasgow? Caledonian Lock &amp; Safe provides professional lock repairs, replacements and emergency solutions. Call us today.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get a free quote</a>
+        <a class="btn ghost" href="tel:01312240035">0131 224 0035</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01312240035">0131 224 0035</a><p class="sub2">0131 224 0035</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>24/7 emergency call outs.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>TRUSTED LOCAL LOCKSMITH SERVICES IN GLASGOW.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>OVER 40 YEARS&#x27; EXPERIENCE SHOWS IN EVERYTHING WE DO.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>At Caledonian Lock &amp; Safe, We offer a 24/7 emergency call-out service to all customers throughout Glasgow, Lanarkshire &amp; Edinburgh.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Free quotes</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Family-run</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>24/7 service</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Guaranteed work</b><span>As stated on your website</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Locksmiths services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>HOME SAFES</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>EURO GRADE SAFES</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>FIRE RESISTANT SAFES</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>DEPOSIT SAFES</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>EMERGENCY LOCKSMITHS</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>LOCKS &amp; KEYS</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Caledonian Lock &amp; Safe Co</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>OVER 40 YEARS&#x27; EXPERIENCE SHOWS IN EVERYTHING WE DO.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>At Caledonian Lock &amp; Safe, We offer a 24/7 emergency call-out service to all customers throughout Glasgow, Lanarkshire &amp; Edinburgh.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Furthermore, our emergency locksmiths are available 24 hours a day and all of our systems include a 12-month guarantee for added peace of mind.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Areas listed on your current website.</p></div>
+    <ul class="areas"><li class="lead">Glasgow</li><li class="">Edinburgh</li><li class="">Lanarkshire</li><li class="">Ayrshire</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01312240035"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>0131 224 0035</span></div></a><a class="row" href="mailto:enquiries@caledonianlock-safe.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>enquiries@caledonianlock-safe.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Registered office (Companies House)</b><span>1020 Pollokshaws Road, Shawlands, Glasgow, G41 2HG</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>CALEDONIAN LOCK &amp; SAFE CO LTD.</b> · Company No. SC191779 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): 1020 Pollokshaws Road, Shawlands, Glasgow, G41 2HG</div>
+  <div>Preview mock-up only — the live website at caledonianlock-safe.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Caledonian Lock &amp; Safe</div>
+</div></footer>
+</body>
+</html>

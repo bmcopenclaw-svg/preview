@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W.J.TROTMAN(BUILDERS)LIMITED — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for W.J.TROTMAN(BUILDERS)LIMITED. Not the live website.">
+<style>:root{--brand:#12466f;--brand-deep:#0a2740;--brand-deep2:#123b5c;--accent:#ffb347;--accent-ink:#8a3f06;--soft:#eef4f9;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for W.J.TROTMAN(BUILDERS)LIMITED — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Bath</span>
+  <span><a href="tel:01749440039">01749 440039</a></span>
+  <span><a href="mailto:ask@trotmanbuilders.co.uk">ask@trotmanbuilders.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="W.J.TROTMAN(BUILDERS)LIMITED logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">W.J.TROTMAN(BUILDERS)LIMITED</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Building Contractors · Bath</p>
+      <h1>Builders – Trust Over 100 Years Trading, Bath</h1>
+      <p class="lead">Trotman Builders Limited is a family-owned construction company based in Peasedown St John, near Bath.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01749440039">01749 440039</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01749440039">01749 440039</a><p class="sub2">01749 440039</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Call For Bath’s Trusted Home Renovations – Over 100 Years’ Experience!</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Over 100 Years Of Experience:.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>with our experienced team today.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Specialists In School And Domestic Projects.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Family-run</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V21H3z M9 21v-6h6v6"/></svg></div><div><b>100+ years&#x27; experience</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Company No. 00799669</b><span>Incorporated 1964 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Based in Bath</b><span>From your website and Companies House</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Building Contractors services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Commercial Building Works</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Office Fit-Outs</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Retail Space Conversions</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>New Builds &amp; Extensions</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Loft Conversions</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Barn Conversions</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose W.J.Trotman(Builders)</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Established in 1919, we bring a wealth of knowledge to every project.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Specialists In School And Domestic Projects.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Areas listed on your current website.</p></div>
+    <ul class="areas"><li class="lead">Bath</li><li class="">Frome</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01749440039"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01749 440039</span></div></a><a class="row" href="mailto:ask@trotmanbuilders.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>ask@trotmanbuilders.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Bath, BA2 8TJ</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>W.J.TROTMAN(BUILDERS)LIMITED</b> · Company No. 00799669 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Unit G9, Frome Business Park, Manor Road, Marston Trading Estate, Frome, Somerset, United Kingdom, BA11 4FN</div>
+  <div>Preview mock-up only — the live website at trotmanbuilders.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; W.J. Trotman Builders</div>
+</div></footer>
+</body>
+</html>

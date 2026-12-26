@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QUEST CLEAN LTD. — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for QUEST CLEAN LTD.. Not the live website.">
+<style>:root{--brand:#c81e1e;--brand-deep:#16181d;--brand-deep2:#22252c;--accent:#ffb4a8;--accent-ink:#c81e1e;--soft:#f4f4f5;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for QUEST CLEAN LTD. — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Manchester</span>
+  <span><a href="tel:01613940869">0161 394 0869</a></span>
+  <span><a href="mailto:info@questclean.co.uk">info@questclean.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="QUEST CLEAN LTD. logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">QUEST CLEAN LTD.</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Commercial Cleaning · Manchester</p>
+      <h1>Commercial cleaning company in Manchester</h1>
+      <p class="lead">Our fully vetted, insured, and professionally trained team is equipped to handle everything from office environments to commercial cleaning across Manchester, Bolton, Bury, Rochdale, and Cheadle, Cheshire.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01613940869">0161 394 0869</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01613940869">0161 394 0869</a><p class="sub2">0161 394 0869</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>15 years of industry experience.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>From office cleaning to urgent one-off cleans, our fully insured and experienced team is here to help.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>With 15 years of experience, we’ve built a reputation for reliability, professionalism, and attention to detail.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>At Quest Clean Ltd, we bring 15 years of experience to every clean, ensuring your space is spotless and welcoming.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Fully insured</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c0-9 6-16 16-16 0 10-6 15-13 16 M4 20c3-5 7-8 12-10"/></svg></div><div><b>15+ years&#x27; experience</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Company No. 11815816</b><span>Incorporated 2019 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Based in Manchester</b><span>From your website and Companies House</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Commercial Cleaning services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Contract Cleaning</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Commercial Cleaning</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Office Cleaning</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>After Builders Cleans</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>End of Tenancy Cleans</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Communal Area Cleaning</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Quest Clean</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>15 years of industry experience.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Fully insured and vetted cleaners.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>With 15 years of experience, we’ve built a reputation for reliability, professionalism, and attention to detail.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Areas listed on your current website.</p></div>
+    <ul class="areas"><li class="lead">Manchester</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01613940869"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>0161 394 0869</span></div></a><a class="row" href="mailto:info@questclean.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>info@questclean.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Registered office (Companies House)</b><span>Colony 5 Piccadilly Place, Manchester, England, M1 3BR</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>QUEST CLEAN LTD.</b> · Company No. 11815816 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Colony 5 Piccadilly Place, Manchester, England, M1 3BR</div>
+  <div>Preview mock-up only — the live website at questclean.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Quest Clean</div>
+</div></footer>
+</body>
+</html>

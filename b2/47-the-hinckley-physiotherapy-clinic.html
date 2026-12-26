@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE HINCKLEY PHYSIOTHERAPY CLINIC LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for THE HINCKLEY PHYSIOTHERAPY CLINIC LTD. Not the live website.">
+<style>:root{--brand:#8a4b17;--brand-deep:#1c1a17;--brand-deep2:#2c2620;--accent:#f0b45a;--accent-ink:#8a4b17;--soft:#f7f3ee;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 02 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for THE HINCKLEY PHYSIOTHERAPY CLINIC LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Hinckley</span>
+  <span><a href="tel:01455632623">01455 632 623</a></span>
+  <span><a href="mailto:enquiries@hinckleyphysio.co.uk">enquiries@hinckleyphysio.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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5YA8shFZcEIxEH/Ry5q8OHPpu6W8vZ2e38gKALWVNuxud+UNnjAbf+/Qx7kAFBRK4V4K4C0BOsBoAdONeCvGpcdhNT7znKV1dMev8F4SbBcqAPUekKHzdf8AuUIEdmP29QqiNF0uhPzhOtJGh82XcSeXsdVEp3bn/wB7/9oADAMBAAIAAwAAABDzznFADLXzzzzzzzzzzzzzzzzzzzzzzzzzzzz/AJBBBBBDl8888888888888888888888888+oBG6JE7xwI888888888888888888888888rFbBFiLZRm+W8888880M4oMM04EQkc8oE80DmrJ7LI+Pw3j8888s884Io88448Q040oU48LRAZO+s7ZQhD8888s8Y8Mc8McssMcMMccs8AB0N1/andOBXvI8n0+LcR8utPLk0XOipUSMrADBRlLqTBCG/Fyr9/UVCY99/YFCQSzqvu+oLj10hAqnwG+8eu+vd/9sc/+qfMoat+Mxka8KbzBBBRiGF8888888888888s8QwsowoUkI88bOBBBGQd888888888888888cssssM8sc8888sfOcO888888888888888888888888888/8QAKBEBAAIBAQYHAQEBAAAAAAAAAQARITFBUWFxgdEQkaGxweHwQCDx/9oACAEDAQE/EPBFQZg2j9fLvNq+rtNGM18dLPmZJlxyTWRvGn1/YHH65y7C97tu/wBlp1ubHlufSIkKT+kYNrMxeK/ekzX8XK8iU5P85QgvN+zreng+SgjfD5W9iaAU5Pggw+Jse0Fzw14m/me39JrsWD5/c5wB75unlrKe52u/woQx9t00fRmOQa5uCzwfr8HB0NeJ3I568DKJ0cnJ/V/QfAL88xNY2m7SpVoes+0/UU5zye0ycRy29w1htZ5td4po+f1EIGecEahSukF6X57/ANBAGzwoZfmHv5QYho4F55aQrvZXo7+TG9oab3W2ORUrNFRkoThK8DfIn9HGcH08Nq2i9fLfzl41uzb1ZQkEu9Ex5HeUmqG/h+JnOYNfvrPws7z59pTNDqdvAt6PwwhFiPeLk2DSnzlVl0xwmaamzvjsxnxsfKftZWs2ltNx3lSNwbA28V9pfQcqx5S6DycjAKWUOm9agjQyWFWbbrdF1KC9EEwKaFXw5QjJjGuFyxzQaKxobIq0b3ZQ7okZLg6NzBoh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" alt="THE HINCKLEY PHYSIOTHERAPY CLINIC LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">THE HINCKLEY PHYSIOTHERAPY CLINIC LTD</span></a>
+  <nav class="links"><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Physiotherapy · Hinckley</p>
+      <h1>The Hinckley Physiotherapy Clinic Ltd</h1>
+      <p class="lead">Hinckley Physiontherapy Clinic based in Hinckley, Leicestershire. Expertise in elite sporting and treat patients from the age of 8 upwards.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01455632623">01455 632 623</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01455632623">01455 632 623</a><p class="sub2">01455 632 623</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Specific insurer accreditation.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>We treat c hildren ( 8 years up) and adults.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>All physiotherapy staff are HCPC and CSP registered.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Excellent links with local gyms and strength and conditioning coaches.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Company No. 07185618</b><span>Incorporated 2010 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Based in Hinckley</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Call us</b><span>01455 632 623</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Email us</b><span>enquiries@hinckleyphysio.co.uk</span></div></div></div></div>
+
+
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose The Hinckley Physiotherapy Clinic</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Specific insurer accreditation.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>All physiotherapy staff are HCPC and CSP registered.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Excellent links with local gyms and strength and conditioning coaches.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Well established clinic</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Hinckley.</p></div>
+    <ul class="areas"><li class="lead">Hinckley</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01455632623"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01455 632 623</span></div></a><a class="row" href="mailto:enquiries@hinckleyphysio.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>enquiries@hinckleyphysio.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Registered office (Companies House)</b><span>25 Falmouth Drive, Hinckley, Leicestershire, LE10 1XQ</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>THE HINCKLEY PHYSIOTHERAPY CLINIC LTD</b> · Company No. 07185618 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): 25 Falmouth Drive, Hinckley, Leicestershire, LE10 1XQ</div>
+  <div>Preview mock-up only — the live website at hinckleyphysio.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Hinckley Physiotherapy Clinic</div>
+</div></footer>
+</body>
+</html>
