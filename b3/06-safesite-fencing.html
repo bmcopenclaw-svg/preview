@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAFESITE FENCING LIMITED — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for SAFESITE FENCING LIMITED. Not the live website.">
+<style>:root{--brand:#c81e1e;--brand-deep:#16181d;--brand-deep2:#22252c;--accent:#ffb4a8;--accent-ink:#c81e1e;--soft:#f4f4f5;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 03 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for SAFESITE FENCING LIMITED — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Reading</span>
+  <span><a href="tel:01183151191">0118 315 1191</a></span>
+  <span><a href="mailto:info@safesitefencing.co.uk">info@safesitefencing.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="SAFESITE FENCING LIMITED logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">SAFESITE FENCING LIMITED</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get a free quote</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Fencing Contractors · Reading</p>
+      <h1>Commercial Security Fencing Contractor</h1>
+      <p class="lead">We&#x27;re a fencing contractor that has built an enviable reputation in Reading, Berkshire for full Fencing upgrades near you and fence repairs.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get a free quote</a>
+        <a class="btn ghost" href="tel:01183151191">0118 315 1191</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01183151191">0118 315 1191</a><p class="sub2">0118 315 1191</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Over 40 years&#x27; experience.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Always free, transparent quotes.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>All staff are DBS checked and CHAS certified.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Free quotes</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Accredited</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>40+ years&#x27; experience</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V21H3z M9 21v-6h6v6"/></svg></div><div><b>Company No. 10629169</b><span>Incorporated 20 February 2017 · Companies House</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Fencing Contractors services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><h3>Commercial Fencing</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V21H3z M9 21v-6h6v6"/></svg></div><h3>Industrial Fencing</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>School Fencing</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Mesh Fencing</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><h3>Palisade Fencing</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Steel Fencing</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Safesite Fencing</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Over 40 years&#x27; experience.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Always free, transparent quotes.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>All staff are DBS checked and CHAS certified.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Work with our experienced staff to find solutions that meet your requirements, within budget.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Areas listed on your current website.</p></div>
+    <ul class="areas"><li class="lead">Reading</li><li class="">Portsmouth</li><li class="">Southampton</li><li class="">Banbury</li><li class="">Croydon</li><li class="">Milton Keynes</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01183151191"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>0118 315 1191</span></div></a><a class="row" href="mailto:info@safesitefencing.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>info@safesitefencing.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Reading, RG7 1TH</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>SAFESITE FENCING LIMITED</b> · Company No. 10629169 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Unit E, Brookside Nursery Industrial Estate Church Road, Swallowfield, Reading, Berkshire, England, RG7 1TH</div>
+  <div>Preview mock-up only — the live website at safesitefencing.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Safesite Fencing</div>
+</div></footer>
+</body>
+</html>

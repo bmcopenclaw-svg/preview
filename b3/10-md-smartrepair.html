@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD SMARTREPAIR LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for MD SMARTREPAIR LTD. Not the live website.">
+<style>:root{--brand:#5b3f99;--brand-deep:#171129;--brand-deep2:#241a3d;--accent:#c9b6ff;--accent-ink:#4b2f8a;--soft:#f1eefb;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 03 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for MD SMARTREPAIR LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Derby</span>
+  <span><a href="tel:01332313313">01332 313313</a></span>
+  <span><a href="mailto:mason@mdsmartrepair.com">mason@mdsmartrepair.com</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="MD SMARTREPAIR LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">MD SMARTREPAIR LTD</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get a free quote</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Vehicle Refinishing · Derby</p>
+      <h1>Car Body Repair &amp; Alloy Wheel Refurbishment</h1>
+      <p class="lead">MD SmartRepair Ltd, Derby’s trusted used car dealer and body repairs specialist, offering dent repairs, alloy refurbishment, used car sales and trade ins.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get a free quote</a>
+        <a class="btn ghost" href="tel:01332313313">01332 313313</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01332313313">01332 313313</a><p class="sub2">01332 313313</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Alloy Wheel Refurbishments</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Car Body Repairs</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Diamond Cutting</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Scratch &amp; Dent Repairs</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Free quotes</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Company No. 10970045</b><span>Incorporated 19 September 2017 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Based in Derby</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14 M6 16l1.5-5h9L18 16 M4 16v3h3v-3 M17 16v3h3v-3"/></svg></div><div><b>Call us</b><span>01332 313313</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Powder Coating services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14 M6 16l1.5-5h9L18 16 M4 16v3h3v-3 M17 16v3h3v-3"/></svg></div><h3>Alloy Wheel Refurbishments</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14 M6 16l1.5-5h9L18 16 M4 16v3h3v-3 M17 16v3h3v-3"/></svg></div><h3>Car Body Repairs</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Diamond Cutting</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Scratch &amp; Dent Repairs</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16h14 M6 16l1.5-5h9L18 16 M4 16v3h3v-3 M17 16v3h3v-3"/></svg></div><h3>Used Car Sales</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Powder Coating</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose MD SmartRepair</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Serving motorists across Derby, we are committed to delivering reliable service and professional results.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>At MD SmartRepair Ltd, every vehicle receives the same level of care and attention — from minor cosmetic repairs to extensive bodywork and complete alloy wheel refurbishment.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>With car body repair, powder coating and diamond cutting carried out in-house, we control the process from start to finish to deliver the finish and quality we expect our name to stand behind.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>From minor cosmetic damage to larger accident repairs, we deliver precision bodywork and refinishing with exceptional attention to detail.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Areas listed on your current website.</p></div>
+    <ul class="areas"><li class="lead">Derby</li><li class="">Burton-on-Trent</li><li class="">Ashbourne</li><li class="">Uttoxeter</li><li class="">Swadlincote</li><li class="">Derbyshire</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01332313313"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01332 313313</span></div></a><a class="row" href="mailto:mason@mdsmartrepair.com"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>mason@mdsmartrepair.com</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Derby, Derbyshire, DE65 5AY</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>MD SMARTREPAIR LTD</b> · Company No. 10970045 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Unit 2 Heath Top Business Park, Church Broughton, Derby, England, DE65 5AY</div>
+  <div>Preview mock-up only — the live website at mdsmartrepair.com is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; MD SmartRepair</div>
+</div></footer>
+</body>
+</html>
