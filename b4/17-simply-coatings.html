@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIMPLY COATINGS LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for SIMPLY COATINGS LTD. Not the live website.">
+<style>:root{--brand:#1d4ed8;--brand-deep:#0f1d3a;--brand-deep2:#152a4f;--accent:#93c5fd;--accent-ink:#1d4ed8;--soft:#eff4fa;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 04 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for SIMPLY COATINGS LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Luton</span>
+  <span><a href="tel:01582258258">01582 258258</a></span>
+  <span><a href="mailto:sales@simplycoatings.co.uk">sales@simplycoatings.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="SIMPLY COATINGS LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">SIMPLY COATINGS LTD</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Powder Coating · Luton</p>
+      <h1>Your local paint and coatings supplier</h1>
+      <p class="lead">Industrial Paint Supplier &amp; Powder Coating Supplier. Distributor of PPG Selemix, HMG Paints, Caparol, Mirka and more. Paint supplier near Luton.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01582258258">01582 258258</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01582258258">01582 258258</a><p class="sub2">01582 258258</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Your local paint and coatings supplier.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>We supply industrial coatings, decorative paint, vehicle finishes and spray equipment, and we mix paint and fill custom aerosols on site.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Family-run</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Company No. 08232783</b><span>Incorporated 2012 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Based in Luton</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Call us</b><span>01582 258258</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Powder Coating services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Industrial Paint Supplier</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Powder Coating Supplier</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Powder Coatings</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Spray Equipment</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Abrasives</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Plasters</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Simply Coatings</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Your local paint and coatings supplier.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>We supply industrial coatings, decorative paint, vehicle finishes and spray equipment, and we mix paint and fill custom aerosols on site.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Luton.</p></div>
+    <ul class="areas"><li class="lead">Luton</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01582258258"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01582 258258</span></div></a><a class="row" href="mailto:sales@simplycoatings.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>sales@simplycoatings.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Barton Le Clay, Bedfordshire, MK45 4RP</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>SIMPLY COATINGS LTD</b> · Company No. 08232783 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Unit B2 Barton Industrial Estate, Faldo Road, Barton-Le-Clay, Near Luton, England, MK45 4RP</div>
+  <div>Preview mock-up only — the live website at simplycoatings.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Simply Coatings</div>
+</div></footer>
+</body>
+</html>

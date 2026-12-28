@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GJS DILLON LIMITED — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for GJS DILLON LIMITED. Not the live website.">
+<style>:root{--brand:#12466f;--brand-deep:#0a2740;--brand-deep2:#123b5c;--accent:#ffb347;--accent-ink:#8a3f06;--soft:#eef4f9;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 04 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for GJS DILLON LIMITED — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Worcester</span>
+  <span><a href="tel:01905676169">01905 676169</a></span>
+  <span><a href="mailto:info@gjsdillon.co.uk">info@gjsdillon.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="GJS DILLON LIMITED logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">GJS DILLON LIMITED</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Chartered Surveyors · Worcester</p>
+      <h1>Regional knowledge and commercial expertise, with you at every stage.</h1>
+      <p class="lead">Each year, we produce our own Worcestershire Commercial Property Market Report, providing a detailed analysis of current conditions and emerging trends across the county’s office and industrial markets.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01905676169">01905 676169</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01905676169">01905 676169</a><p class="sub2">01905 676169</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Regulated by RICS and ISO 9001 accredited, we are committed to delivering clear advice and exceptional client service.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Our directors are Royal Institution of Chartered Surveyors (RICS) Registered and remain closely involved in every instruction.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>GJS Dillon is a Worcestershire-based commercial property consultancy and firm of Chartered Surveyors</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>Accredited</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Chartered</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Company No. 09790939</b><span>Incorporated 2015 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Based in Worcester</b><span>From your website and Companies House</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Chartered Surveyors services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Sales, Lettings &amp; Acquisitions</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Commercial Property Management</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Building Surveying &amp; Project Consultancy</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Valuations, rent reviews &amp; lease renewals</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Residential Surveys</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Reinstatement cost assessments</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Gjs Dillon</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Regulated by RICS and ISO 9001 accredited, we are committed to delivering clear advice and exceptional client service.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Our directors are Royal Institution of Chartered Surveyors (RICS) Registered and remain closely involved in every instruction.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>GJS Dillon is a Worcestershire-based commercial property consultancy and firm of Chartered Surveyors</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Reinstatement cost assessments: stop underinsurance before it becomes an expensive problem.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Worcester.</p></div>
+    <ul class="areas"><li class="lead">Worcester</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01905676169"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01905 676169</span></div></a><a class="row" href="mailto:info@gjsdillon.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>info@gjsdillon.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Registered office (Companies House)</b><span>7 Roman Way Business Centre, Droitwich, Worcestershire, United Kingdom, WR9 9AJ</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>GJS DILLON LIMITED</b> · Company No. 09790939 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): 7 Roman Way Business Centre, Droitwich, Worcestershire, United Kingdom, WR9 9AJ</div>
+  <div>Preview mock-up only — the live website at gjsdillon.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; GJS Dillon</div>
+</div></footer>
+</body>
+</html>

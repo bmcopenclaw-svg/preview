@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHANCE CONSTRUCTION LTD — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for CHANCE CONSTRUCTION LTD. Not the live website.">
+<style>:root{--brand:#0e7490;--brand-deep:#0b2530;--brand-deep2:#123542;--accent:#ffb35c;--accent-ink:#0e7490;--soft:#eef6f8;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 04 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for CHANCE CONSTRUCTION LTD — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Shrewsbury</span>
+  <span><a href="tel:07790574284">07790 574284</a></span>
+  <span><a href="mailto:office@chanceconstruction.co.uk">office@chanceconstruction.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="CHANCE CONSTRUCTION LTD logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">CHANCE CONSTRUCTION LTD</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Building Contractors · Shrewsbury</p>
+      <h1>Builders in Shrewsbury</h1>
+      <p class="lead">Call Chance Construction Ltd in Shrewsbury. With nearly 50 years of experience, our building company offers domestic and commercial services across Shrewsbury.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:07790574284">07790 574284</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:07790574284">07790 574284</a><p class="sub2">07790 574284</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>At Chance Construction Ltd, we combine nearly 50 years of experience with a passion for quality and customer satisfaction.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Chance Construction Ltd was established in 2013, but our roots in the construction industry go back nearly 50 years.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Trusted network of suppliers.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>50 years of construction expertise.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>50+ years&#x27; experience</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Company No. 08802599</b><span>Incorporated 2013 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Based in Shrewsbury</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Call us</b><span>07790 574284</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Plant Hire services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Residential Builders</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Commercial Builders</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Building Renovations</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Roofing Services</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Property Maintenance</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Groundworks</h3><p>Groundworks for residential and commercial projects, ensuring a solid foundation for success.</p></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose Chance Construction</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>At Chance Construction Ltd, we combine nearly 50 years of experience with a passion for quality and customer satisfaction.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Chance Construction Ltd was established in 2013, but our roots in the construction industry go back nearly 50 years.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Call us today to discuss your next project and experience the difference of working with a company that prioritises quality and customer satisfaction.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Trusted network of suppliers.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>50 years of construction expertise.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Residential, commercial or industrial, our reliable maintenance services can sort it.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Areas listed on your current website.</p></div>
+    <ul class="areas"><li class="lead">Shrewsbury</li><li class="">Bewdley</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:07790574284"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>07790 574284</span></div></a><a class="row" href="mailto:office@chanceconstruction.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>office@chanceconstruction.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Nobold, Shrewsbury SY5 8NW</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>CHANCE CONSTRUCTION LTD</b> · Company No. 08802599 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Anglo House, Worcester Road, Stourport-On-Severn, Worcestershire, DY13 9AW</div>
+  <div>Preview mock-up only — the live website at chanceconstruction.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; Chance Construction</div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE COLOUR CREW LLP — website redesign preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Free website redesign mock-up prepared for THE COLOUR CREW LLP. Not the live website.">
+<style>:root{--brand:#5b3f99;--brand-deep:#171129;--brand-deep2:#241a3d;--accent:#c9b6ff;--accent-ink:#4b2f8a;--soft:#f1eefb;}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+/* preview bar */
+.pvbar{background:#0b1220;color:#cbd5e1;font-size:12.5px;padding:8px 0;text-align:center;letter-spacing:.01em}
+.pvbar b{color:#fff;background:var(--brand);padding:2px 8px;border-radius:999px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+/* top strip */
+.topstrip{background:var(--brand-deep);color:#e8eef7;font-size:14px}
+.topstrip .wrap{display:flex;gap:22px;flex-wrap:wrap;justify-content:space-between;padding:9px 0}
+.topstrip a{text-decoration:none;font-weight:600}
+.topstrip span{display:inline-flex;align-items:center;gap:7px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e8ecf1}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px;width:auto;object-fit:contain}
+.wordmark{font-weight:800;letter-spacing:-.02em;font-size:21px;line-height:1.05}
+.wordmark small{display:block;font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#334155}
+.links a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:12px;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -8px var(--brand)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:#cbd5e1;color:#0f172a;background:#fff}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.small{padding:11px 16px;font-size:14.5px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--brand-deep) 0%,var(--brand-deep2) 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 85% 10%,rgba(255,255,255,.10),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:66px 0 74px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-size:clamp(31px,4.2vw,50px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
+.hero p.lead{font-size:19px;color:#dbe6f3;margin:0 0 28px;max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero .btn.primary{background:var(--accent);color:#101820;box-shadow:0 10px 24px -10px var(--accent)}
+.hero .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.06)}
+.hero .btn.ghost:hover{border-color:#fff;color:#fff}
+.herocard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:30px;backdrop-filter:blur(6px)}
+.herocard .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.herocard .num{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;text-decoration:none;color:#fff;margin:0 0 6px}
+.herocard .num:hover{color:var(--accent)}
+.herocard .sub2{color:#b9cade;font-size:14.5px;margin:0 0 20px}
+.herocard ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.herocard li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#e6eef7;font-weight:600}
+.herocard li svg{flex:0 0 20px;color:var(--accent);margin-top:2px}
+.chips{display:none;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:0}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.11);color:#eaf1f8;border:1px solid rgba(255,255,255,.16)}
+.chips svg{width:15px;height:15px;color:var(--accent)}
+.hero-media{position:relative}
+.hero-media img{width:100%;height:400px;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55)}
+.hero-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(10,16,28,.78);color:#fff;font-size:12px;padding:6px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+/* trust */
+.trust{background:#fff;border-bottom:1px solid #e8ecf1}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.trust .item{display:flex;gap:12px;align-items:flex-start}
+.trust .ico{flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.trust b{display:block;font-size:15px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:#64748b;display:block;line-height:1.35}
+/* sections */
+section{padding:76px 0}
+.eyebrow2{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;font-weight:800}
+.sub{font-size:17.5px;color:#475569;max-width:62ch;margin:0 0 36px}
+.head{max-width:760px}
+.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9f0;border-radius:18px;padding:24px;transition:.18s}
+.card:hover{box-shadow:0 18px 38px -24px rgba(15,23,42,.35);transform:translateY(-2px);border-color:#d5dce6}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.card h3{margin:0 0 8px;font-size:18.5px;letter-spacing:-.01em}
+.card p{margin:0;color:#5b6b7f;font-size:15.5px;line-height:1.5}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split.solo{grid-template-columns:minmax(0,760px)}
+.split.solo .why{grid-template-columns:1fr 1fr;display:grid}@media(max-width:640px){.split.solo .why{grid-template-columns:1fr}}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why .dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+.why svg{width:15px;height:15px}
+.photo-frame{position:relative}
+.photo-frame img{border-radius:22px;height:440px;width:100%;object-fit:cover}
+.photo-frame .tag{position:absolute;left:14px;bottom:14px;font-size:11.5px;background:rgba(10,16,28,.75);color:#fff;padding:6px 10px;border-radius:8px}
+/* areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 8px}
+.areas li{background:#fff;border:1px solid #dde3ec;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.areas li.lead{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* price table */
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.price b{display:block;font-size:17px}
+.price span{font-size:14px;color:#64748b}
+.price em{font-style:normal;font-size:26px;font-weight:800;color:var(--brand);white-space:nowrap}
+/* contact */
+.contact{background:var(--brand-deep);color:#fff}
+.contact .eyebrow2{color:var(--accent)}
+.contact .sub{color:#c8d6e6}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:44px}
+.cbox{display:grid;gap:16px}
+.cbox .row{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.cbox .row .ico{flex:0 0 42px;height:42px;border-radius:12px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--accent)}
+.cbox b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fb3c8;font-weight:700}
+.cbox span{font-size:17px;font-weight:600}
+form{background:#fff;color:#0f172a;border-radius:22px;padding:26px;display:grid;gap:13px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{margin:0 0 4px;font-size:20px}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{font-size:13px;font-weight:700;color:#334155;display:block;margin-bottom:5px}
+input,textarea{width:100%;padding:12px 13px;border:1px solid #cfd8e3;border-radius:10px;font:inherit;font-size:15.5px;background:#fbfcfe}
+textarea{min-height:110px;resize:vertical}
+form .note{font-size:12.5px;color:#64748b;margin:0}
+form button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:15px;font-weight:800;font-size:16px;cursor:not-allowed;opacity:.95}
+/* footer */
+footer{background:#0b1220;color:#8ea0b6;font-size:13.5px;padding:34px 0 44px}
+footer .wrap{display:grid;gap:8px}
+footer b{color:#e2e8f0}
+footer a{color:#cbd5e1}
+.ph{border:2px dashed #c7d2e0;border-radius:18px;min-height:200px;display:grid;place-items:center;text-align:center;padding:22px;color:#64748b;font-size:14px;font-weight:600;background:#f8fafc}
+.hero .ph{border-color:rgba(255,255,255,.35);color:#dbe6f3;background:rgba(255,255,255,.06);min-height:340px}
+@media(max-width:960px){.hero .wrap,.split,.contact-grid{grid-template-columns:1fr}.hero-media img{height:300px}.grid3{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.prices{grid-template-columns:1fr}}
+@media(max-width:640px){section{padding:54px 0}.grid3{grid-template-columns:1fr}.hero .wrap{padding:38px 0 46px;gap:26px}h1{font-size:29px}.hero p.lead{font-size:16.5px;margin-bottom:22px}.nav .wrap{flex-wrap:wrap;row-gap:4px;padding:12px 0 8px}.nav .btn{display:none}.links{display:flex;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;font-size:14px;padding:4px 0 6px;order:3;-webkit-overflow-scrolling:touch}.links::-webkit-scrollbar{display:none}.hero-media img{height:230px}.herocard{padding:22px}.trust .wrap{grid-template-columns:1fr 1fr;gap:14px}.topstrip .wrap{gap:6px;font-size:12.5px;justify-content:flex-start}.topstrip span:nth-child(3){display:none}.btns{flex-direction:column}.btns .btn{width:100%}.photo-frame img{height:280px}.price{flex-direction:column;gap:6px}}
+
+/* Batch 04 overflow guards: long emails / labels / place names wrap instead of pushing the page wide */
+.trust .item,.trust .item>div,.trust .item b,.trust .item span,.cbox .row,.cbox .row>div,.cbox .row span,.cbox .row b,
+.herocard li span,.why li span,.areas li,.card h3,.card p,.footer div{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.footer div,footer div{overflow-wrap:anywhere}
+@media(max-width:640px){.cbox .row span{font-size:15px}.trust .item b{font-size:14.5px}.trust .item{gap:9px}.trust .ico{flex:0 0 34px;height:34px}}
+
+.grid3.two{grid-template-columns:repeat(2,1fr)}</style>
+</head>
+<body id="top">
+<div class="pvbar"><b>Preview</b> Free redesign mock-up prepared for THE COLOUR CREW LLP — this is not your live website.</div>
+
+<div class="topstrip"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg> Milton Keynes</span>
+  <span><a href="tel:01908904430">01908 904 430</a></span>
+  <span><a href="mailto:sales@colourcrew.co.uk">sales@colourcrew.co.uk</a></span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img class="logoimg" src="data:image/jpeg;base64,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" alt="THE COLOUR CREW LLP logo" style="" loading="lazy"><span class="wordmark" style="position:absolute;left:-9999px">THE COLOUR CREW LLP</span></a>
+  <nav class="links"><a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="btn primary small" href="#contact">Get in touch</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Printing · Milton Keynes</p>
+      <h1>Printing Experts in Milton Keynes</h1>
+      <p class="lead">The Colour Crew Milton Keynes | Large Format Printing Experts in Milton Keynes | Trusted by UK businesses for over 30 years.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="tel:01908904430">01908 904 430</a>
+      </div>
+    </div>
+    <div class="hero-media"><div class="herocard"><p class="k">Get in touch</p><a class="num" href="tel:01908904430">01908 904 430</a><p class="sub2">01908 904 430</p><ul><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Based in Milton Keynes with over 30 years of experience, we are expert large format printers trusted by major UK businesses.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Our team has years of experience and a passion for precision.</span></li><li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Local Printing Services: Milton Keynes.</span></li></ul></div></div>
+  </div>
+</section>
+
+<div class="trust"><div class="wrap"><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V5z"/></svg></div><div><b>30+ years&#x27; experience</b><span>As stated on your website</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Company No. OC318552</b><span>Incorporated 2006 · Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></div><div><b>Based in Milton Keynes</b><span>From your website and Companies House</span></div></div><div class="item"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Call us</b><span>01908 904 430</span></div></div></div></div>
+
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">What we do</p><h2>Printing services</h2><p class="sub">Taken from the services listed on your current website.</p></div>
+    <div class="grid3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Large Format Printing</h3><p>Our team specializes in large format printing and design, offering tailored solutions that help your brand stand out.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Posters</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Banners</h3><p>These banners are portable, easy to set up, and grab attention quickly.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Foamex Boards</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Dibond Signs</h3></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Shop Signage</h3></div></div>
+  </div>
+</section>
+
+
+<section class="soft" id="why">
+  <div class="wrap split solo">
+    <div>
+      <p class="eyebrow2">Why choose us</p>
+      <h2>Why choose The Colour Crew</h2>
+      <p class="sub">Points taken from your current website.</p>
+      <ul class="why"><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Based in Milton Keynes with over 30 years of experience, we are expert large format printers trusted by major UK businesses.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Our team has years of experience and a passion for precision.</span></li><li><span class="dot"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span>Local Printing Services: Milton Keynes.</span></li></ul>
+    </div>
+    
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Areas covered</p><h2>Areas covered</h2><p class="sub">Based in Milton Keynes.</p></div>
+    <ul class="areas"><li class="lead">Milton Keynes</li><li class="">Surrounding areas</li></ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow2">Get in touch</p><h2>Get in touch</h2><p class="sub">Call, email or send the short form and we&#x27;ll get back to you.</p></div>
+    <div class="contact-grid">
+      <div class="cbox"><a class="row" href="tel:01908904430"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Phone</b><span>01908 904 430</span></div></a><a class="row" href="mailto:sales@colourcrew.co.uk"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><div><b>Email</b><span>sales@colourcrew.co.uk</span></div></a><div class="row"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></div><div><b>Address</b><span>Unit 6, Ward Road, Bletchley, MK1 1JA</span></div></div></div>
+      <form onsubmit="return false" aria-label="Example contact form">
+        <h3>Send an enquiry</h3>
+        <div class="two">
+          <div><label>Name</label><input type="text" placeholder="Your name"></div>
+          <div><label>Phone</label><input type="tel" placeholder="Your number"></div>
+        </div>
+        <div><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div><label>How can we help?</label><textarea placeholder="Tell us what you need and your postcode"></textarea></div>
+        <button type="button" disabled>Send enquiry</button>
+        <p class="note">Example form — sends straight to your inbox on the live site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div><b>THE COLOUR CREW LLP</b> · Company No. OC318552 · Registered in England &amp; Wales</div>
+  <div>Registered office (Companies House): Unit 6 Ward Road, Bletchley, Milton Keynes, MK1 1JA</div>
+  <div>Preview mock-up only — the live website at colourcrew.co.uk is unchanged. Company details from Companies House; all other content taken from your own website.</div>
+  <div>&copy; The Colour Crew</div>
+</div></footer>
+</body>
+</html>
